@@ -1,0 +1,30 @@
+{
+  "name": "elvar-clothing-backend",
+  "version": "1.0.0",
+  "description": "REST API backend for Elvar Clothing - Sri Lankan clothing store",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "build": "echo \"No build step required for this project\"",
+    "db:migrate": "node scripts/migrate.js",
+    "postinstall": "echo \"Dependencies installed. Run 'npm run db:migrate' once to initialize the database schema.\""
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.6",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "joi": "^17.13.3",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^2.2.0",
+    "mysql2": "^3.9.7",
+    "nodemailer": "^6.9.13"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.1"
+  }
+}

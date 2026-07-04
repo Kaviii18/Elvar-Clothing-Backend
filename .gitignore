@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+
+# Runtime uploads (user-generated content should not be committed;
+# on Railway the filesystem is ephemeral, so production uploads
+# should ultimately be moved to persistent/object storage such as
+# S3, Cloudinary, or a Railway Volume).
+uploads/*
+!uploads/.gitkeep
+
+# Coverage / test artifacts
+coverage/
