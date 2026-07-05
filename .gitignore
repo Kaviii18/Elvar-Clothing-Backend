@@ -1,0 +1,9 @@
+# Dependencies
+node_modules/
+
+# Environment
+.env
+
+# OS/editor cruft
+.DS_Store
+*.log
